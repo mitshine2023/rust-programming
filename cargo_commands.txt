@@ -1,0 +1,53 @@
+C:\Users\mites\Downloads\rust_projects\cargo_projects\read_system_command>doskey /history
+cargo new verilog_parser
+cd verilog_parser
+dir
+notepad netlist.v
+cd src
+notepad main.rs
+cd ..
+cargo build
+cargo run
+dir
+cd target
+dir
+cd ..
+dir
+cargo run >> output.txt
+dir
+notepad output.txt
+cd ..
+cargo new read_file
+cd read_file
+cd src
+notepad main.rs
+cd ..
+notepad input.txt
+dir
+cargo build
+cargo run
+cd ..
+cargo new read_execute
+cd read_execute
+cd src
+notepad main.rs
+cd ..
+notepad commands.txt
+cargo build
+cargo run
+cd ..
+cargo new read_system_command
+cd read_system_command
+cd src
+notepad main.rs
+cd ..
+notepad commands.txt
+cargo build
+cargo run
+cargo build
+cargo run
+cargo build
+cargo run
+doskey /history
+
+C:\Users\mites\Downloads\rust_projects\cargo_projects\read_system_command>
