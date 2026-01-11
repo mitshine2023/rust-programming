@@ -1,0 +1,28 @@
+For Windows:
+
+Install Visual Studio 2022 not the latest version.
+Note: There is some issue with the Visual Studio 2026, so use 2022.
+
+"https://visualstudio.microsoft.com/vs/older-downloads/"
+
+Select "Desktop Development with C++" and click install
+
+Install "rustup‑init.exe" from "https://rustup.rs/"
+  
+Rust Programming:
+
+notepad main.rs
+rustc main.rs
+main or main.exe or ./main
+
+Cargo Programming:
+
+cargo new verilog_parser
+cd verilog_parser
+dir
+notepad netlist.v
+cd src
+notepad main.rs
+cd ..
+cargo build
+cargo run >> output.txt
