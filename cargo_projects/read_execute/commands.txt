@@ -1,0 +1,2 @@
+echo Hello from Rust
+echo This is a system task

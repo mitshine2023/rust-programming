@@ -1,0 +1,17 @@
+Rust is a systems programming language focused on safety, speed, and concurrency.
+Rust is a systems programming language focused on safety, speed, and concurrency.
+Rust is a systems programming language focused on safety, speed, and concurrency.
+Rust is a systems programming language focused on safety, speed, and concurrency.
+
+Compression works best when data contains repetition.
+Compression works best when data contains repetition.
+Compression works best when data contains repetition.
+
+This file is used to demonstrate file compression and extraction
+using a Rust command-line application.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+End of sample file.

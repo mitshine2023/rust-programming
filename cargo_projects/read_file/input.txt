@@ -1,0 +1,3 @@
+Hello Rust
+This is a file input example
+Reading line by line

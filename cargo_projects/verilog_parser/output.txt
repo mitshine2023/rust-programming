@@ -1,0 +1,30 @@
+Module {
+    name: "simple_and",
+    ports: [
+        "a",
+        "b",
+        "y",
+    ],
+    wires: [
+        "n1",
+    ],
+    instances: [
+        Instance {
+            cell_type: "and",
+            name: "U1",
+            connections: [
+                "n1",
+                "a",
+                "b",
+            ],
+        },
+        Instance {
+            cell_type: "not",
+            name: "U2",
+            connections: [
+                "y",
+                "n1",
+            ],
+        },
+    ],
+}
